@@ -1,0 +1,8 @@
+# ISITShare — configuration Apache (XAMPP)
+# Empêche le listage des dossiers (les fichiers de uploads/ sont déjà bloqués
+# par leur propre .htaccess).
+
+Options -Indexes
+
+# Page d'accueil par défaut
+DirectoryIndex index.php

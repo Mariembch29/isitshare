@@ -1,0 +1,7 @@
+# ISITShare — dossier des fichiers envoyés
+#
+# Les PDF sont lus par PHP (download.php) et ne doivent JAMAIS être servis
+# directement par Apache : cela empêche l'exécution d'un faux fichier et
+# l'accès aux documents masqués.
+
+Require all denied

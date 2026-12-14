@@ -1,0 +1,22 @@
+# Local desktop/project metadata
+.freebuff/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# User-uploaded files; keep the bundled demo PDFs and access-control file
+/uploads/documents/*
+!/uploads/documents/.htaccess
+!/uploads/documents/exemple-*.pdf
